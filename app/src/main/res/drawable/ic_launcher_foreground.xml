@@ -1,0 +1,118 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="1.0"
+        android:scaleY="1.0"
+        android:translateX="0"
+        android:translateY="0">
+
+        <!-- Outer Decorative Circle -->
+        <path
+            android:fillColor="#66BB6A"
+            android:pathData="M54,54m-50,0a50,50 0,1,1 100,0a50,50 0,1,1 -100,0"/>
+
+        <!-- Middle Circle -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M54,54m-44,0a44,44 0,1,1 88,0a44,44 0,1,1 -88,0"/>
+
+        <!-- Inner White Circle Background -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,54m-36,0a36,36 0,1,1 72,0a36,36 0,1,1 -72,0"/>
+
+        <!-- Gradient Effect - Light Top -->
+        <path
+            android:fillColor="#E8F5E9"
+            android:pathData="M54,18 A36,36 0,0,1 90,54 L54,54 Z"/>
+
+        <!-- Large Central Pill/Capsule -->
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M42,32 L66,32 A11,11 0,0,1 77,43 L77,65 A11,11 0,0,1 66,76 L42,76 A11,11 0,0,1 31,65 L31,43 A11,11 0,0,1 42,32 Z"/>
+
+        <!-- Pill Top Half (Lighter shade) -->
+        <path
+            android:fillColor="#66BB6A"
+            android:pathData="M42,32 L66,32 A11,11 0,0,1 77,43 L77,54 L31,54 L31,43 A11,11 0,0,1 42,32 Z"/>
+
+        <!-- Pill Dividing Line -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeColor="#FFFFFF"
+            android:pathData="M31,54 L77,54"/>
+
+        <!-- Medical Cross - Vertical -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M51,40 L57,40 L57,68 L51,68 Z"/>
+
+        <!-- Medical Cross - Horizontal -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M40,51 L68,51 L68,57 L40,57 Z"/>
+
+        <!-- Small Decorative Pills - Top Right -->
+        <path
+            android:fillColor="#81C784"
+            android:pathData="M80,28 A4,4 0,0,1 84,32 L84,36 A4,4 0,0,1 80,40 L76,40 A4,4 0,0,1 72,36 L72,32 A4,4 0,0,1 76,28 Z"/>
+
+        <!-- Small Decorative Pills - Top Left -->
+        <path
+            android:fillColor="#81C784"
+            android:pathData="M28,28 A4,4 0,0,1 32,32 L32,36 A4,4 0,0,1 28,40 L24,40 A4,4 0,0,1 20,36 L20,32 A4,4 0,0,1 24,28 Z"/>
+
+        <!-- Small Decorative Pills - Bottom Right -->
+        <path
+            android:fillColor="#81C784"
+            android:pathData="M80,72 A4,4 0,0,1 84,76 L84,80 A4,4 0,0,1 80,84 L76,84 A4,4 0,0,1 72,80 L72,76 A4,4 0,0,1 76,72 Z"/>
+
+        <!-- Small Decorative Pills - Bottom Left -->
+        <path
+            android:fillColor="#81C784"
+            android:pathData="M28,72 A4,4 0,0,1 32,76 L32,80 A4,4 0,0,1 28,84 L24,84 A4,4 0,0,1 20,80 L20,76 A4,4 0,0,1 24,72 Z"/>
+
+        <!-- Clock/Alarm Indicator Circle -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M78,30m-8,0a8,8 0,1,1 16,0a8,8 0,1,1 -16,0"/>
+
+        <!-- Clock Outer Ring -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M78,30m-6,0a6,6 0,1,1 12,0a6,6 0,1,1 -12,0"/>
+
+        <!-- Clock Inner -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M78,30m-4.5,0a4.5,4.5 0,1,1 9,0a4.5,4.5 0,1,1 -9,0"/>
+
+        <!-- Clock Hour Hand -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeWidth="1.2"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:pathData="M78,30 L78,27"/>
+
+        <!-- Clock Minute Hand -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:strokeWidth="1.2"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:pathData="M78,30 L80. 5,30"/>
+
+        <!-- Shine/Gloss Effect (top left) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillAlpha="0.3"
+            android:pathData="M54,18 A36,36 0,0,1 72,22 A30,30 0,0,0 54,24 Z"/>
+
+    </group>
+</vector>
